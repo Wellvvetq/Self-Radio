@@ -1,8 +1,39 @@
+<p align="center"><img src="self_radio.png" width="104" alt="Self Radio"></p>
+
 # Self Radio
 
-Мод для VODKA, который добавляет станцию в игровое меню радио. Версия 3.3.0 работает с настольным приложением Яндекс Музыки.
+Своё радио в VODKA • Windows x64 • Одиночная игра
 
-**[Скачать установщик для Windows x64](https://github.com/Wellvvetq/Self-Radio/releases/latest/download/SelfRadio-Setup.exe)** · [Архив для ручной установки](https://github.com/Wellvvetq/Self-Radio/releases/latest/download/SelfRadio.zip) · [Все выпуски](https://github.com/Wellvvetq/Self-Radio/releases)
+[![Скачивания файлов релизов](https://img.shields.io/github/downloads/Wellvvetq/Self-Radio/total?color=79e6d2&label=downloads)](https://github.com/Wellvvetq/Self-Radio/releases)
+
+| Версия | Установщик | Ручная установка |
+| --- | --- | --- |
+| Стабильная 3.3.0 • Яндекс Музыка | [Скачать EXE](https://github.com/Wellvvetq/Self-Radio/releases/latest/download/SelfRadio-Setup.exe) | [ZIP](https://github.com/Wellvvetq/Self-Radio/releases/latest/download/SelfRadio.zip) |
+| [4.0 Preview 1](https://github.com/Wellvvetq/Self-Radio/releases/tag/v4.0.0-preview.1) • четыре источника | [Скачать EXE](https://github.com/Wellvvetq/Self-Radio/releases/download/v4.0.0-preview.1/SelfRadio-Setup.exe) | [ZIP с инструкцией](https://github.com/Wellvvetq/Self-Radio/releases/download/v4.0.0-preview.1/SelfRadio.zip) |
+
+## 4.0 Preview 1
+
+Внутренний номер сборки **3.99.0**. Проверены отдельные компоненты и установка. Проверка в игре ещё нужна.
+
+<img src="menu.png" width="380" alt="Меню источников"> <img src="line.png" width="380" alt="Синхронная строка песни">
+
+Тестовые кадры из рендерера мода с демонстрационными данными.
+
+1. Закройте игру. Запустите установщик, укажите папку VODKA и включите **yandex_radio.asi** в модах. Для телефона и приглушения на время диалогов сначала установите [VISE 0.7.1](https://github.com/letilav0/VISE/releases/tag/v0.7.1) с Luau, phone_app и включённым overlay. Остальные функции работают без него.
+2. Выберите станцию в машине или штатном меню наушников. Откройте **F8** и переключайте источник клавишами **Num 4 / 6**. Включите Num Lock. **8 / 2** перемещают курсор, **5** выбирает, **0** возвращает назад.
+3. Для Яндекс Музыки или Spotify подготовьте очередь в настольном плеере. «Моя волна» и плейлисты используют русский интерфейс Яндекс Музыки. Для локальных файлов скопируйте MP3, FLAC или WAV в `mods\SelfRadio\Music`. Для прямого HTTPS-потока добавьте строку `Название|https://…` в `mods\SelfRadio\Radio.txt`. Папки создаются при запуске.
+4. При закрытом меню **Num 1 / 3** переключают треки, **7** показывает карточку, **9** ставит лайк в Яндекс Музыке или сохраняет запись в локальной библиотеке для других источников. **+ / −** регулируют громкость. На геймпаде удерживайте крестовину влево и нажмите **X / B** на Xbox или **□ / ○** на DualSense.
+5. В меню доступны размер, прозрачность, клавиши, история, диагностика и язык. Для локального текста положите одноимённый LRC рядом с песней. При включении LRCLIB сервис получает название и исполнителя.
+
+Проверка стабильных обновлений идёт через GitHub при запуске. Её можно отключить. Для установки выберите новую версию в «Обновлениях» и подтвердите клавишей Num 5. После выхода проверяются SHA-256 и подпись пакета. Предварительные версии скачиваются вручную. Удаление через Setup сохраняет настройки, музыку и VISE. Счётчик учитывает скачивания файлов релизов, включая повторные.
+
+## English
+
+Choose stable 3.3.0 for Yandex Music or **4.0 Preview 1** for Spotify desktop, local tracks and internet radio. Close the game, run Setup, select the VODKA folder and enable yandex_radio.asi. Optional phone and dialogue features require VISE with Luau and overlay. Press F8, then Num 4/6 to switch sources. Use 8/2 to navigate, 5 to select and 0 to go back. See the bilingual guide in the ZIP. Build 3.99.0 is a preview with component tests only.
+
+---
+
+<details><summary>Инструкция для стабильной версии 3.3.0</summary>
 
 ## Установка
 
@@ -40,3 +71,5 @@
 
 Это неофициальный проект. Основа — [GTA VI Spotify Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) от c4k3ss. [Лицензия](LICENSE.txt) · [Лицензии зависимостей](THIRD-PARTY.txt).
 
+
+</details>
